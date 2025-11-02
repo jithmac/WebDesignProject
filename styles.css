@@ -1,0 +1,272 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Quicksand:wght@300..700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 600px 800px 450px 400px ;
+    grid-template-areas: 
+    'header'
+    'description'
+    'links'
+    'footer';
+     gap: .5rem;
+     font-family: "Bricolage Grotesque", sans-serif;
+}
+
+.img-space {
+    grid-area: header;
+    width: 100%;
+    height: 620px;
+    background-image: url('pexels-genine-alyssa-pedreno-andrada-1263127-2403209.jpg'); 
+    background-size: cover;
+    background-position: center;
+    margin-bottom: 20px;
+}
+.nav-bar {
+    grid-area: header;
+    position: fixed;
+    top: 0;
+    height: 150px;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    padding: 10px;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.493), transparent);
+    transition: 0.3s ease;
+}
+
+.nav-bar-scroll {
+    background: white;
+}
+
+.nav-bar .logo {
+    position: absolute;
+    left: 40px;
+    top: 20px;
+    height: 100px;
+    width: 100px;
+} 
+
+.nav-bar .logo img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100px;
+    left: 0;
+    top:0;
+}
+.nav-bar .links {
+    position: absolute;
+    right: 20px;
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    padding: 30px;
+}
+
+.nav-bar .links a {
+    font-size: 1.2rem;
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    padding: 10px 15px;
+}
+
+
+.nav-bar .links a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    color: rgb(216, 215, 215);
+    transition: 0.3s ease;
+}
+
+.img-space .main-title {
+    grid-area: title;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    height: 100%;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+.title1 {
+    font-size: 3.5rem;
+    text-align: center;
+    margin-bottom: 5px;
+}
+.title2 {
+    font-size: 1.5rem;
+    text-align: center;
+}
+
+.description {
+    grid-area: description;
+    padding: 30px;
+    font-size: 1.2rem;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: row;
+}
+
+.description-paragraph {
+    width: 50%;
+    height: auto;
+    padding: 25px;
+    font-size: 1.4rem;
+    padding-top: 100px;
+}
+
+.description-paragraph h3 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.description-img {
+    width: 50%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    padding: 25px;
+}
+
+.description-img img {
+    max-width: 100%;
+    height: 100%;
+    border-radius: 10px;
+}
+
+.description .imgs {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    padding-top: 50px;
+}
+
+.description .imgs img {
+    height: 150px;
+    width: auto;
+}
+
+.links-boxes {
+    grid-area: links;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    flex-wrap: nowrap;
+    padding: 30px;
+    gap: 20px;
+}
+
+.links-boxes .box {
+    background-color: lightgray;
+    width: 22%;
+    height: 300px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0px 8px rgba(0, 0, 0, 0.295);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    transition: 0.3s ease-in;
+}
+
+.links-boxes .box:hover {
+    box-shadow: 0px 0px 8px rgba(0, 0, 0, 0.904);
+}
+
+
+#explore {
+    background: url('holly-mandarich-UVyOfX3v0Ls-unsplash.jpg');
+    background-position: center;
+    background-size: cover;
+}
+
+#hotels {
+    background: url('HeritanceKandalama.jpg');
+    background-position: center;
+    background-size: cover;
+}
+
+#guide {
+    background: url('shu-gen-Sri-Lanka-on-wooden-sign-269107001-1440x823.jpg');
+    background-position: center;
+    background-size: 300px 300px;
+}
+
+#rides {
+    background: url('Sri-Lanka-Road-Trip-Itinerary-Things-To-Do-14.jpg');
+    background-position: center;
+    background-size: cover;
+}
+.links-boxes .box .title {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    flex-grow: 1;
+    display: flex;
+    align-items: flex-end;
+    color: white;
+    font-size: 1.1rem;
+    text-shadow: 2px 2px 2px black;
+}
+
+.links-boxes .box .btn {
+    background-color: lightblue;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    width: 100%;
+}
+
+.links-boxes .box .btn a {
+    text-decoration: none;
+    color: rgb(7, 7, 7);
+    font-weight: bold;
+}
+
+
+.links-boxes .box .btn a:hover {
+    color: white;
+    transition: 0.3s ease;
+}
+
+.footer {
+    grid-area: footer;
+    background-color: lightgray;
+    display: flex;
+}
+
+.footer .footer-nav {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    width: 50%;
+}
+
+.footer .footer-nav a {
+    text-decoration: none;
+    padding: 20px;
+    color: black;
+}
+
+.footer .footer-contactus {
+    font-size: 1.2rem;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+}
+
+.footer .footer-contactus div {
+    padding: 15px;
+} 
+
+
+

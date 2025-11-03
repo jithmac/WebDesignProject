@@ -116,16 +116,33 @@ body {
 }
 
 .description-paragraph {
+    opacity: 0;
     width: 50%;
     height: auto;
     padding: 25px;
     font-size: 1.4rem;
     padding-top: 100px;
+    transform: translateY(30px);
+    transition: 1s ease;
 }
 
+.description-paragraph.show {
+    opacity: 1;
+    transform: translateY(0);
+} 
+
+
 .description-paragraph h3 {
+    opacity: 0;
     font-size: 2rem;
     margin-bottom: 15px;
+    transform: translateY(30px);
+    transition: 0.5s ease;
+}
+
+.description-paragraph h3.show {
+    opacity: 1;
+    transform: translateY(0);
 }
 
 .description-img {

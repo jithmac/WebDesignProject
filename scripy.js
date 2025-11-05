@@ -4,7 +4,7 @@ document.addEventListener('DOMContentLoaded', function(){
 
 
     document.addEventListener('scroll', function(){
-        if (scrollY > 0){
+        if (scrollY > 100){
             navBar.classList.add('nav-bar-scroll');
         
             links.forEach(function(link) {

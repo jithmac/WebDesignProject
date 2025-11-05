@@ -39,7 +39,8 @@ body {
     flex-direction: row;
     padding: 10px;
     background: linear-gradient(to bottom, rgba(0, 0, 0, 0.493), transparent);
-    transition: 0.3s ease;
+    transition: 1s ease-in-out;
+    z-index: 100;
 }
 
 .nav-bar-scroll {
@@ -151,7 +152,15 @@ body {
     display: flex;
     justify-content: center;
     padding: 25px;
+    opacity: 0;
+    transform: translateX(40px);
+    transition: 1s ease;
 }
+.description-img.show {
+    opacity: 1;
+    transform: translateX(0px);
+}
+
 
 .description-img img {
     max-width: 100%;
@@ -164,12 +173,21 @@ body {
     flex-direction: row;
     flex-wrap: nowrap;
     justify-content: space-between;
-    padding-top: 50px;
+    padding-top: 20px;
+
 }
 
 .description .imgs img {
     height: 150px;
     width: auto;
+    opacity: 0;
+    transform: translateX(-40px);
+    transition: 0.5 ease;
+}
+
+.description .imgs img.show {
+    opacity: 1;
+    transform: translateX(0);
 }
 
 .links-boxes {
@@ -186,7 +204,8 @@ body {
     background-color: lightgray;
     width: 22%;
     height: 300px;
-    padding: 20px;
+    padding: 0;
+    margin: 0;
     border-radius: 10px;
     box-shadow: 0 0px 8px rgba(0, 0, 0, 0.295);
     display: flex;
@@ -196,8 +215,20 @@ body {
     transition: 0.3s ease-in;
 }
 
+/*@keyframes pop {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(-20px);
+    }
+}*/
 .links-boxes .box:hover {
-    box-shadow: 0px 0px 8px rgba(0, 0, 0, 0.904);
+    box-shadow: 1px 1px 6px rgba(0, 0, 0, 0.904);
+    /*animation: pop 0.3s ease;*/
+    transform: translateY(-10px);
+    transition: 0.3s ease;
 }
 
 
@@ -236,11 +267,9 @@ body {
 }
 
 .links-boxes .box .btn {
-    background-color: lightblue;
-    color: white;
-    padding: 10px 20px;
-    border-radius: 5px;
+    background: lightblue;
     width: 100%;
+    padding: 20px;
 }
 
 .links-boxes .box .btn a {
@@ -249,10 +278,25 @@ body {
     font-weight: bold;
 }
 
+.links-boxes .box .btn a::after {
+    content: '\00bb';     /* adds a » symbol */
+    opacity: 0;           /* hidden at first */
+    font-size: 20px ;
+    position: absolute;
+    right: -10px;
+    transition: 0.5s;
+}
 
-.links-boxes .box .btn a:hover {
-    color: white;
-    transition: 0.3s ease;
+
+.links-boxes .box .btn:hover {
+    background: white;
+    transition: 0.3s ease-in-out;
+    padding-left: 5px;  
+}
+
+.links-boxes .box .btn:hover a::after {
+    opacity: 1;
+    right: 0;
 }
 
 .footer {

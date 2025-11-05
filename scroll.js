@@ -30,3 +30,36 @@ const paragraph = new IntersectionObserver((entries) => {
 const paragraphs = document.querySelectorAll('.description-paragraph');
 
 paragraphs.forEach(paragraph => observer.observe(paragraph));
+
+
+//small images scroll effect
+const simgs = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      setTimeout(() => {
+        entry.target.classList.add('show');
+      }, 1000);
+      
+      observer.unobserve(entry.target);
+    }
+  });
+});
+
+const imgs = document.querySelectorAll('.description .imgs img');
+
+imgs.forEach(img =>observer.observe(img));
+
+
+  //description img scroll
+const desimg = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('show');
+      observer.unobserve(entry.target);
+    }
+  });
+});
+
+const desimgs = document.querySelectorAll('.description-img');
+
+desimgs.forEach(desimg => observer.observe(desimg));

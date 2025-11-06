@@ -28,7 +28,6 @@ const paragraph = new IntersectionObserver((entries) => {
 });
 
 const paragraphs = document.querySelectorAll('.description-paragraph');
-
 paragraphs.forEach(paragraph => observer.observe(paragraph));
 
 
@@ -61,5 +60,19 @@ const desimg = new IntersectionObserver((entries) => {
 });
 
 const desimgs = document.querySelectorAll('.description-img');
-
 desimgs.forEach(desimg => observer.observe(desimg));
+
+
+const linkBoxObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('show');
+            linkBoxObserver.unobserve(entry.target);
+        }
+    });
+}, {
+    threshold: 0.1
+});
+
+const linkBoxes = document.querySelectorAll('.links-boxes');
+linkBoxes.forEach(box => linkBoxObserver.observe(box));

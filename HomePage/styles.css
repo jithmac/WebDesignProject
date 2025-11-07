@@ -98,7 +98,7 @@ body {
     width: 100%;
     color: white;
     text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
-    backdrop-filter: brightness(0.7);
+    backdrop-filter: brightness(0.6);
     position: absolute;
     top: 0;
 }
@@ -139,7 +139,7 @@ body {
 
 .description-paragraph h3 {
     opacity: 0;
-    font-size: 1.5rem;
+    font-size: 1.6rem;
     margin-bottom: 15px;
     transform: translateY(30px);
     transition: 0.5s ease;
@@ -211,7 +211,7 @@ body {
     display: flex;
     flex-direction: row;
     justify-content: space-around;
-    flex-wrap: nowrap;
+    flex-wrap: wrap;
     padding: 30px;
     gap: 20px;
     opacity: 0;
@@ -339,6 +339,12 @@ body {
     min-width: 180px;
 }
 
+.site-footer .about {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
 .site-footer .about .footer-logo {
     width: 90px;
     height: auto;

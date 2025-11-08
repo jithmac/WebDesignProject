@@ -3,13 +3,15 @@
     margin: 0;
     padding: 0;
 }
+
+
 .qoute {
-    height: 800px;
+    height: 100vh;
     background: url('lou-lou-b-photo-xSI-8hwyUzE-unsplash.jpg');
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
-    font-size: 5rem;
+    font-size: 4rem;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -19,56 +21,78 @@
     
 
 }
+
 .title{
-    font-size: 3rem;
+    font-size: 1.6rem;
     text-align: center;
     font-family: Georgia, 'Times New Roman', Times, serif;
     margin-top: 40px;
+    font-weight: bold;
 }
 
 .title1{
-    font-size: 1.5rem;
+    font-size: 1.2rem;
     text-align: center;
     font-family: Georgia, 'Times New Roman', Times, serif;
     margin-top: 10px;
 }
+
+.p-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
 .p1{
+    width: 75%;
+    font-size: 1rem;
     text-align: center;
     margin-top: 25px;
 }
-.p2{
-    text-align: center;
-}
+
 .H-title{
-    font-size: 3rem;
+    font-size: 1.6rem;
+    font-weight: bold;
     margin-top: 70px;
     font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
 }
-.boxes{
+
+.hotel-container {
     display: flex;
     flex-direction: row;
-    margin-left: 150px;
-    margin-right: 150px;
-    
-    
-    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    align-items: flex-start;
+    opacity: 0;
+    transform: translateY(30px);
+    transition: 0.6s ease-in;
+}
+
+.hotel-container.show {
+    opacity: 1;
+    transform: translateY(0);
 }
 
 .Hotels{
-    height: 450px;
-    width: 380px;
-    border: 1px solid rgb(247, 247, 247);
+    height: 470px;
+    width: 26%;
+    min-width: 254px;
     border-radius: 5px;
-    box-shadow: 0px 0px 10px rgb(149, 148, 148);
+    box-shadow: 0px 0px 5px rgb(149, 148, 148);
     margin-top: 40px;
-    
-
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    transition: 0.5s ease;
 }
 .Hotels:hover{
-    
-    background-color: rgb(7, 132, 233);
+    background-color: rgb(3, 104, 138);
     color: white;   
 }
+
 @keyframes slider {
     0%{transform: translateX(0%);}
     10%{transform: translateX(-100%);}
@@ -84,6 +108,13 @@
 
     
 }
+
+.buttonHolder {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 3px;
+}
 .buttonHolder .button{
     background-color: rgba(166, 167, 168, 0.874);
     width: 10px;
@@ -95,11 +126,11 @@
 .buttonHolder .button:hover{
     background-color: rgba(255, 255, 255, 0.971);
 }
-.buttonHolder{
-    
+/*.buttonHolder{
     left: 25%;
     bottom: 0;  
-}
+}*/
+
 .wallpaperHoder{
     height: 250px;
     display: grid;
@@ -217,14 +248,16 @@
 }
 .Discription{
     margin-top: 10px;
-    padding: 5px;
+    padding: 10px;
+    font-size: 1rem;
 }
 
 /* Guides*/
-.guides{
-    font-size: 3rem;
+.guides-title{
+    font-size: 1.6rem;
+    font-weight: bold;
     margin-top: 120px;
-    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
 }
 #imgs {
     border-radius: 100%;
@@ -238,31 +271,64 @@
 }
 #imgs img {
     width: 400px;
-    height: 200px;  
+    height: 200px;
+    transition: 0.3s ease-in-out;  
 }
 
-.container-1 {
+#imgs img:hover {
+    transform: scale(1.1);
+}
+
+.guides {
+    width: 100%;
+    padding:30px;
     display: flex;
     flex-direction: row;
-    padding: 25px;
-    margin-left: 100px;
-    margin-right: 100px;  
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
 }
+
 .guider {
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     height: 400px;
-    width: 500px;
+    width: 25%;
     position: relative;
+    transition: 0.5s ease-in-out;
+    opacity: 0;
+    transform: translateY(30px);
 }
-.guider  p{
-    padding: 5px;
+
+.guider.show {
+    transform: translateY(0);
+    opacity: 1;
 }
-.guider #d{
+
+.guider:hover {
+    transform: scale(1.1);
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+
+.guider-name {
+    width: 100%;
+    text-align: center;
+}
+
+.guider-name p {
     padding: 10px;
 }
+
+.guider #d{
+    text-align: center;
+    padding: 10px;
+    font-size: 0.8rem;
+}
+
 .container-2 {
     display: flex;
     flex-direction: row;

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="../ContactUs/contactus.css">
+</head>
+<body>
+    <div id="nav-bar"></div>
+    <div class="main-title">
+        <img src="../ContactUs/photo_2025-11-06_23-26-19-removebg-preview.png" alt="Logo">
+        <p class="name">JKK Travels (pvt)ltd.</p>
+    </div>
+    <div class="forms" >
+
+        <!--Submit Contact Details-->
+        <form action="" class="contact-us" name="form1">
+            <div class="title">
+                <p>Submit Your Request</p>
+            </div>
+            <div class="input-area">
+                <input type="text" placeholder="Name" name="name">
+                <input type="email" placeholder="Email" name="email">
+                <input type="number" placeholder="Phone Number" name="phonenumber">
+                <input type="submit" value="Submit" id="btn">
+            </div>
+        </form>
+
+        <!--Hotels Form-->
+        <form action="" class="hotels" name="form2">
+            <div class="title">
+                <p>Book Your Hotel</p>
+            </div>
+            <div class="select-area">
+                <p class="select-p">Please Select a Hotel</p> 
+                    <select name="hotel" id="hotel" size="1">
+                        <option value="queens"> Queen's Hotel - Kandy</option>
+                        <option value="venue">Vanue Hotel - Colombo</option>
+                        <option value="bastille"> Bastille - Galle</option>
+                    </select>
+            </div>
+            <div class="input-area">
+                <input type="number" placeholder="Number of People" name="numofpeople">
+                <input type="number" placeholder="How Many Rooms" name="rooms">
+                <input type="date" placeholder="Date" name="date"> 
+                <input type="text" placeholder="Name" name="name">
+                <input type="email" placeholder="Email" name="email">
+                <input type="submit" value="Submit" id="btn">   
+            </div>
+        </form>
+
+        <!--Guide Form-->
+        <form action="" class="guide" name="form3">
+            <div class="title">
+                <p>Find Your Guide</p>
+            </div>
+            <div class="select-area">
+                <p class="select-p">Please Select a guide </p>
+                    <select name="guide" id="guide">
+                        <option value="g1">Mr.Perera</option>
+                        <option value="g2">Mr.Ravi</option>
+                        <option value="g3">Ms.Anika</option>
+                        <option value="g4">Mr.Dilan</option>
+                        <option value="g5">Ms.Senali</option>
+                        <option value="g6">Mr.Kasun</option>
+                        <option value="g7">Ms.Tharush</option>
+                        <option value="g8">Mr.Nimal</option>
+                    </select>
+            </div>
+            <div class="input-area">
+                <input type="date" placeholder="Date" id="date">
+                <input type="text" placeholder="Name" id="name">
+                <input type="email" placeholder="Email" id="name">
+                <input type="submit" value="Submit" id="btn">
+            </div>
+        </form>
+    </div>
+    <div id="footer-area" style="width: 100%;"></div>
+    <script src="../NavBar/nav-bar-script.js"></script>
+    <script src="../footer/footer.js"></script>
+    <script src="../ContactUs/validations.js"></script>
+    <script src="../ContactUs//validation2.js"></script>
+
+</body>
+</html>

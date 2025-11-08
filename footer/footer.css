@@ -4,17 +4,18 @@
     font-family: "Bricolage Grotesque", sans-serif;
 }
 .site-footer {
+    width: 100%;
     background: #0f1724; /* deep navy */
     color: #e6eef8;
     padding: 48px 24px 20px;
 }
 
 .site-footer .container {
+    width: 100%;
     display: flex;
     gap: 32px;
     align-items: flex-start;
     justify-content: space-between;
-    max-width: 1200px;
     margin: 0 auto;
 }
 

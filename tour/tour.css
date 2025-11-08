@@ -1,0 +1,273 @@
+
+* {
+    margin: 0;
+    padding: 0;
+}
+.qoute {
+    height: 800px;
+    background: url('lou-lou-b-photo-xSI-8hwyUzE-unsplash.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    font-size: 5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-shadow: 2px 2px 4px black;
+    
+
+}
+.title{
+    font-size: 3rem;
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-top: 40px;
+}
+
+.title1{
+    font-size: 1.5rem;
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-top: 10px;
+}
+.p1{
+    text-align: center;
+    margin-top: 25px;
+}
+.p2{
+    text-align: center;
+}
+.H-title{
+    font-size: 3rem;
+    margin-top: 70px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.boxes{
+    display: flex;
+    flex-direction: row;
+    margin-left: 150px;
+    margin-right: 150px;
+    
+    
+    justify-content: space-around;
+}
+
+.Hotels{
+    height: 450px;
+    width: 380px;
+    border: 1px solid rgb(247, 247, 247);
+    border-radius: 5px;
+    box-shadow: 0px 0px 10px rgb(149, 148, 148);
+    margin-top: 40px;
+    
+
+}
+.Hotels:hover{
+    
+    background-color: rgb(7, 132, 233);
+    color: white;   
+}
+@keyframes slider {
+    0%{transform: translateX(0%);}
+    10%{transform: translateX(-100%);}
+    20%{transform: translateX(-100%);}
+    30%{transform: translateX(-200%);}
+    40%{transform: translateX(-200%);}
+    50%{transform: translateX(-200%);}
+    60%{transform: translateX(-300%);}
+    70%{transform: translateX(-300%);}
+    80%{transform: translateX(-300%);}
+    90%{transform: translateX(0%);}
+    100%{transform: translateX(0%);}
+
+    
+}
+.buttonHolder .button{
+    background-color: rgba(166, 167, 168, 0.874);
+    width: 10px;
+    height: 10px;
+    border-radius: 100%;
+    display: inline-block;
+    margin: .3rem;   
+}
+.buttonHolder .button:hover{
+    background-color: rgba(255, 255, 255, 0.971);
+}
+.buttonHolder{
+    
+    left: 25%;
+    bottom: 0;  
+}
+.wallpaperHoder{
+    height: 250px;
+    display: grid;
+    grid-template-columns: repeat(4, 100%);
+    animation: slider 20s ease-in-out infinite alternate;
+} 
+/*queen hotel*/
+.queenPhotos{
+   width: 100%;
+   overflow: hidden; /* important: hides overflowing slides */
+   position: relative;
+   margin-top: 10px;
+}
+   
+.queenPhotos #slider-img-1{
+    background: url('693521831.jpg');
+    height: 250px;
+    background-size: cover;
+    background-position: center;
+    
+}
+.queenPhotos #slider-img-2{
+    background: url('693521863.jpg');
+    height: 250px;
+    background-size: cover;
+    background-position: center;
+}
+.queenPhotos #slider-img-3{
+    background: url('701765587.jpg');
+    height: 250px;
+    background-size: cover;
+    background-position: center; 
+}
+.queenPhotos #slider-img-4{
+    background: url('722566503.jpg');
+    height: 250px;
+    background-size: cover;
+    background-position: center;   
+}
+
+/* venue hotel*/
+.venuePhotos{
+    width: 100%;
+    overflow: hidden; /* important: hides overflowing slides */
+    position: relative;
+    margin-top: 10px;
+    
+}
+.venuePhotos #slider-img-1{
+    background: url('85094349.jpg');
+    height: 250px;
+    background-size: cover;
+    background-position: center;
+    
+} 
+.venuePhotos #slider-img-2{
+    background: url('85101710.jpg');
+    height: 250px;
+    background-size: cover;
+    background-position: center;
+    
+} 
+.venuePhotos #slider-img-3{
+    background: url('85493432.jpg');
+    height: 250px;
+    background-size: cover;
+    background-position: center;
+    
+} 
+.venuePhotos #slider-img-4{
+    background: url('85095426.jpg');
+    height: 250px;
+    background-size: cover;
+    background-position: center;
+    
+} 
+
+
+/*bastile hotel*/
+.bastillePhotos{
+   width: 100%;
+   overflow: hidden; /* important: hides overflowing slides */
+   position: relative;
+   margin-top: 10px;
+}  
+.bastillePhotos #slider-img-1{
+    background: url('128041747.jpg');
+    height: 250px;
+    background-size: cover;
+    background-position: center;
+    
+}
+.bastillePhotos #slider-img-2{
+    background: url('325145147.jpg');
+    height: 250px;
+    background-size: cover;
+    background-position: center; 
+}
+.bastillePhotos #slider-img-3{
+    background: url('174997442.jpg');
+    height: 250px;
+    background-size: cover;
+    background-position: center;   
+}
+.bastillePhotos #slider-img-4{
+    background: url('128042763.jpg');
+    height: 250px;
+    background-size: cover;
+    background-position: center;  
+}
+.Hotel{
+    font-size: 1.5rem;
+    margin-top: 20px;
+    font-weight: bold;
+}
+.Discription{
+    margin-top: 10px;
+    padding: 5px;
+}
+
+/* Guides*/
+.guides{
+    font-size: 3rem;
+    margin-top: 120px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+#imgs {
+    border-radius: 100%;
+    width: 200px;
+    height: 200px;
+    box-shadow: 0px 0px 10px rgb(149, 148, 148);
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;  
+}
+#imgs img {
+    width: 400px;
+    height: 200px;  
+}
+
+.container-1 {
+    display: flex;
+    flex-direction: row;
+    padding: 25px;
+    margin-left: 100px;
+    margin-right: 100px;  
+}
+.guider {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 400px;
+    width: 500px;
+    position: relative;
+}
+.guider  p{
+    padding: 5px;
+}
+.guider #d{
+    padding: 10px;
+}
+.container-2 {
+    display: flex;
+    flex-direction: row;
+    padding: 25px;
+    margin-left: 100px;
+    margin-right: 100px;
+    
+}

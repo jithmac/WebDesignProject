@@ -22,6 +22,7 @@ body {
     align-items: center;
     justify-content: center;
     padding: 20px;
+    margin-bottom: 30px;
 }
 
 .main-title img {
@@ -34,99 +35,73 @@ body {
 }
 
 .forms {
-    width: 100%;
     display: flex;
     flex-direction: column;
+    width: 75%;
+    height: auto;
     justify-content: center;
     align-items: center;
+    margin-bottom: 40px;
+    box-shadow: 0 0 5px solid rgba(0, 0, 0, 0.459);
 }
 
 .forms form {
-    width: 60%;
     display: flex;
     flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    border: 0px solid rgba(0, 0, 0, 0.219);
-    box-shadow: 0 0 5px rgba(0, 0, 0, 0.411);
-    margin: 20px;
-    padding: 20px;
-    background: rgb(3, 104, 138);
-}
-
-.forms form .select-p {
-    color: rgba(255, 255, 255, 0.548);
-}
-
-.forms .contact-us {
-    display: flex;
-    flex-direction: column;
+    width: 85%;
+    height: 100vh;
     justify-content: center;
     align-items: center;
+    
 }
+
+
 
 .title {
-    font-size: 2rem;
-    font-weight: 400;  
+    font-size: 1.5rem;
+    text-align: center;
 }
-
 
 .input-area {
     display: flex;
     flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    width: 75%;
+    gap: 10px;
+
 }
 
-.input-area input {
-    font-size: 1rem;
-    margin: 10px;
-    padding: 10px;
-    width: 100%;
-    border: 0;
-    outline: none;
-    border-bottom: 1px solid black;
-    background: rgb(3, 104, 138);
-    transition: 0.3s ease;
-}
-
-.input-area input:focus {
-    border-bottom: 1px solid black;
-    transform: scaleX(1.05);
-}
-.input-area input::placeholder {
-    font-size: 1rem;
-    color: rgba(255, 255, 255, 0.548);
-}
 .select-area {
-    width: 100%;
-    padding: 10px;
     display: flex;
     flex-direction: row;
-    align-items: center;
-    justify-content: center;
+    gap: 10px;
 }
 
-.select-area select {
-    width: 50%;
-    padding: 10px;
-    margin: 5px;
+
+.other-destination {
+    display: none;
 }
 
-#btn {
+.other-destination.show {
+    display: block;
+}
+
+
+.input-area {
+    width: 70%;
+    padding: 5px;
+    margin-bottom: 10px;
+}
+
+input {
+    padding: 20px;
     border: 0;
-    width: 50%;
-    background: rgb(12, 199, 12);
-    color: hsl(0, 0%, 100%);
-    border-radius: 5px;
-    transition: 0.3s ease;
+    outline: 0;
+    border-bottom: 1px solid black;
 }
 
-#btn:hover {
-    cursor: pointer;
-    box-shadow: 0px 0px 4px black;
-    background: rgb(7, 155, 7);
+.select-area{
+    padding-top: 20px;
 }
 
-
+.destination-area {
+    padding-top: 20px;
+}

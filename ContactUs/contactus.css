@@ -1,4 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Quicksand:wght@300..700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
 *{
     margin: 0;
     padding: 0;
@@ -34,28 +35,27 @@ body {
     font-size: 3rem;
 }
 
-.forms {
+/*.forms {
     display: flex;
     flex-direction: column;
     width: 75%;
-    height: auto;
+    height: fit-content;
     justify-content: center;
     align-items: center;
     margin-bottom: 40px;
-    box-shadow: 0 0 5px solid rgba(0, 0, 0, 0.459);
+    border: 2px solid black;
 }
 
-.forms form {
+form {
     display: flex;
     flex-direction: column;
     width: 85%;
     height: 100vh;
     justify-content: center;
     align-items: center;
-    
+    border: 2px solid black;
+    padding: 20px;
 }
-
-
 
 .title {
     font-size: 1.5rem;
@@ -104,4 +104,99 @@ input {
 
 .destination-area {
     padding-top: 20px;
+}*/
+
+#contactus-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 50%;
+    height: fit-content;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.267);
+    margin: 20px;
+}
+
+.title {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+.input-area {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;  
+}
+
+.input-area #box-input {
+    width: 75%;
+    padding: 15px;
+    margin: 10px;
+    border: 0;
+    outline: 0;
+    border-bottom: 1px solid black;
+    position: relative;
+    transition: 0.3s ease-in-out;
+    
+}
+
+.input-area #box-input:focus{
+    background: #b6b6b625;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+}
+
+
+
+.select-area {
+    width: 75%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+.select-area select {
+    padding: 10px;
+}
+
+.destination-area {
+    width: 75%;
+  
+}
+
+.destination-area p {
+    padding-bottom: 10px;
+
+}
+
+.other-destination {
+    display: none;
+}
+
+.other-destination input {
+    padding: 10px;
+}
+
+.other-destination.show {
+    display: block;
+}
+
+#btn {
+    padding: 10px;
+    border-radius: 5px;
+    border: 0;
+    background: #0f1724;
+    color: #e6eef8;
+    width: 25%;
+    margin: 20px;
+}
+
+#btn:hover {
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.541);
+    background: #090d14;
+    color: #fcfcfc;
 }

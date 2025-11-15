@@ -22,26 +22,3 @@ function doValidateForm1(event) {
 }
 
 document.forms["form1"].addEventListener("submit", doValidateForm1);
-
-
-
-
-function doValidateForm3(event) {
-
-    let name = document.forms["form3"]["name"].value;
-    let email = document.forms["form3"]["email"].value;
-    let phoneNum = document.forms["form3"]["date"].value;
-
-    if (name == "") {
-        alert ("Enter the name!");
-        event.preventDefault();
-    }
-
-    if (email == "") {
-        alert ("Please Enter the Email.");
-        event.preventDefault();
-    }
-    
-}
-
-document.forms["form3"].addEventListener("submit", doValidateForm3);
